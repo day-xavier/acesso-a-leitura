@@ -89,6 +89,8 @@ censo["populacao"] = censo["populacao"].astype(int)
 # %% [markdown]
 # ## Separar município e UF e filtrar o Nordeste
 # "Recife (PE)" vira duas colunas: `municipio` = "Recife" e `uf` = "PE".
+# Também criamos `estado` com o nome por extenso ("Pernambuco"), que é como
+# o cadastro de bibliotecas do SNBP identifica os estados.
 # Os municípios do Nordeste são os de código IBGE começando com 2
 # (MA, PI, CE, RN, PB, PE, AL, SE e BA).
 
@@ -98,7 +100,13 @@ censo = pd.concat([censo.drop(columns="municipio_uf"), partes], axis=1)
 
 nordeste = censo[censo["cod_ibge"].str.startswith("2")].copy()
 
-ordem = ["cod_ibge", "municipio", "uf", "populacao", "taxa_alfabetizacao",
+estados = {
+    "MA": "Maranhão", "PI": "Piauí", "CE": "Ceará", "RN": "Rio Grande do Norte",
+    "PB": "Paraíba", "PE": "Pernambuco", "AL": "Alagoas", "SE": "Sergipe", "BA": "Bahia",
+}
+nordeste["estado"] = nordeste["uf"].map(estados)
+
+ordem = ["cod_ibge", "municipio", "uf", "estado", "populacao", "taxa_alfabetizacao",
          "renda_media", "renda_mediana",
          "pct_sem_instrucao_fund_incompleto", "pct_fund_completo_medio_incompleto",
          "pct_medio_completo_sup_incompleto", "pct_superior_completo"]
