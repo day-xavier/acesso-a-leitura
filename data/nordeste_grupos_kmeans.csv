@@ -1,0 +1,1795 @@
+cod_ibge,municipio,uf,grupo
+2100055,Açailândia,MA,3
+2100105,Afonso Cunha,MA,1
+2100154,Água Doce do Maranhão,MA,1
+2100204,Alcântara,MA,1
+2100303,Aldeias Altas,MA,2
+2100402,Altamira do Maranhão,MA,1
+2100436,Alto Alegre do Maranhão,MA,2
+2100477,Alto Alegre do Pindaré,MA,2
+2100501,Alto Parnaíba,MA,3
+2100550,Amapá do Maranhão,MA,1
+2100600,Amarante do Maranhão,MA,2
+2100709,Anajatuba,MA,2
+2100808,Anapurus,MA,2
+2100832,Apicum-Açu,MA,1
+2100873,Araguanã,MA,1
+2100907,Araioses,MA,1
+2100956,Arame,MA,2
+2101004,Arari,MA,3
+2101103,Axixá,MA,3
+2101202,Bacabal,MA,3
+2101251,Bacabeira,MA,1
+2101301,Bacuri,MA,2
+2101350,Bacurituba,MA,1
+2101400,Balsas,MA,3
+2101509,Barão de Grajaú,MA,3
+2101608,Barra do Corda,MA,3
+2101707,Barreirinhas,MA,1
+2101731,Belágua,MA,1
+2101772,Bela Vista do Maranhão,MA,1
+2101806,Benedito Leite,MA,1
+2101905,Bequimão,MA,2
+2101939,Bernardo do Mearim,MA,1
+2101970,Boa Vista do Gurupi,MA,1
+2102002,Bom Jardim,MA,2
+2102036,Bom Jesus das Selvas,MA,2
+2102077,Bom Lugar,MA,1
+2102101,Brejo,MA,2
+2102150,Brejo de Areia,MA,1
+2102200,Buriti,MA,1
+2102309,Buriti Bravo,MA,1
+2102325,Buriticupu,MA,1
+2102358,Buritirana,MA,1
+2102374,Cachoeira Grande,MA,1
+2102408,Cajapió,MA,2
+2102507,Cajari,MA,1
+2102556,Campestre do Maranhão,MA,3
+2102606,Cândido Mendes,MA,1
+2102705,Cantanhede,MA,1
+2102754,Capinzal do Norte,MA,1
+2102804,Carolina,MA,3
+2102903,Carutapera,MA,2
+2103000,Caxias,MA,3
+2103109,Cedral,MA,2
+2103125,Central do Maranhão,MA,1
+2103158,Centro do Guilherme,MA,1
+2103174,Centro Novo do Maranhão,MA,2
+2103208,Chapadinha,MA,2
+2103257,Cidelândia,MA,1
+2103307,Codó,MA,2
+2103406,Coelho Neto,MA,2
+2103505,Colinas,MA,2
+2103554,Conceição do Lago-Açu,MA,1
+2103604,Coroatá,MA,1
+2103703,Cururupu,MA,2
+2103752,Davinópolis,MA,3
+2103802,Dom Pedro,MA,3
+2103901,Duque Bacelar,MA,1
+2104008,Esperantinópolis,MA,1
+2104057,Estreito,MA,3
+2104073,Feira Nova do Maranhão,MA,1
+2104081,Fernando Falcão,MA,1
+2104099,Formosa da Serra Negra,MA,1
+2104107,Fortaleza dos Nogueiras,MA,3
+2104206,Fortuna,MA,2
+2104305,Godofredo Viana,MA,3
+2104404,Gonçalves Dias,MA,2
+2104503,Governador Archer,MA,2
+2104552,Governador Edison Lobão,MA,2
+2104602,Governador Eugênio Barros,MA,1
+2104628,Governador Luiz Rocha,MA,1
+2104651,Governador Newton Bello,MA,1
+2104677,Governador Nunes Freire,MA,1
+2104701,Graça Aranha,MA,1
+2104800,Grajaú,MA,3
+2104909,Guimarães,MA,3
+2105005,Humberto de Campos,MA,2
+2105104,Icatu,MA,2
+2105153,Igarapé do Meio,MA,1
+2105203,Igarapé Grande,MA,1
+2105302,Imperatriz,MA,3
+2105351,Itaipava do Grajaú,MA,1
+2105401,Itapecuru Mirim,MA,2
+2105427,Itinga do Maranhão,MA,3
+2105450,Jatobá,MA,1
+2105476,Jenipapo dos Vieiras,MA,1
+2105500,João Lisboa,MA,3
+2105609,Joselândia,MA,1
+2105658,Junco do Maranhão,MA,1
+2105708,Lago da Pedra,MA,2
+2105807,Lago do Junco,MA,2
+2105906,Lago Verde,MA,2
+2105922,Lagoa do Mato,MA,1
+2105948,Lago dos Rodrigues,MA,2
+2105963,Lagoa Grande do Maranhão,MA,1
+2105989,Lajeado Novo,MA,1
+2106003,Lima Campos,MA,1
+2106102,Loreto,MA,2
+2106201,Luís Domingues,MA,1
+2106300,Magalhães de Almeida,MA,1
+2106326,Maracaçumé,MA,1
+2106359,Marajá do Sena,MA,1
+2106375,Maranhãozinho,MA,2
+2106409,Mata Roma,MA,1
+2106508,Matinha,MA,2
+2106607,Matões,MA,2
+2106631,Matões do Norte,MA,2
+2106672,Milagres do Maranhão,MA,1
+2106706,Mirador,MA,2
+2106755,Miranda do Norte,MA,2
+2106805,Mirinzal,MA,3
+2106904,Monção,MA,1
+2107001,Montes Altos,MA,1
+2107100,Morros,MA,2
+2107209,Nina Rodrigues,MA,1
+2107258,Nova Colinas,MA,1
+2107308,Nova Iorque,MA,1
+2107357,Nova Olinda do Maranhão,MA,1
+2107407,Olho d'Água das Cunhãs,MA,2
+2107456,Olinda Nova do Maranhão,MA,2
+2107506,Paço do Lumiar,MA,3
+2107605,Palmeirândia,MA,2
+2107704,Paraibano,MA,2
+2107803,Parnarama,MA,1
+2107902,Passagem Franca,MA,2
+2108009,Pastos Bons,MA,2
+2108058,Paulino Neves,MA,2
+2108108,Paulo Ramos,MA,1
+2108207,Pedreiras,MA,3
+2108256,Pedro do Rosário,MA,2
+2108306,Penalva,MA,2
+2108405,Peri Mirim,MA,2
+2108454,Peritoró,MA,1
+2108504,Pindaré-Mirim,MA,3
+2108603,Pinheiro,MA,3
+2108702,Pio XII,MA,1
+2108801,Pirapemas,MA,1
+2108900,Poção de Pedras,MA,1
+2109007,Porto Franco,MA,3
+2109056,Porto Rico do Maranhão,MA,1
+2109106,Presidente Dutra,MA,3
+2109205,Presidente Juscelino,MA,2
+2109239,Presidente Médici,MA,1
+2109270,Presidente Sarney,MA,1
+2109304,Presidente Vargas,MA,2
+2109403,Primeira Cruz,MA,2
+2109452,Raposa,MA,3
+2109502,Riachão,MA,3
+2109551,Ribamar Fiquene,MA,1
+2109601,Rosário,MA,2
+2109700,Sambaíba,MA,1
+2109759,Santa Filomena do Maranhão,MA,1
+2109809,Santa Helena,MA,1
+2109908,Santa Inês,MA,3
+2110005,Santa Luzia,MA,1
+2110039,Santa Luzia do Paruá,MA,3
+2110104,Santa Quitéria do Maranhão,MA,2
+2110203,Santa Rita,MA,1
+2110237,Santana do Maranhão,MA,1
+2110278,Santo Amaro do Maranhão,MA,1
+2110302,Santo Antônio dos Lopes,MA,2
+2110401,São Benedito do Rio Preto,MA,2
+2110500,São Bento,MA,1
+2110609,São Bernardo,MA,1
+2110658,São Domingos do Azeitão,MA,1
+2110708,São Domingos do Maranhão,MA,1
+2110807,São Félix de Balsas,MA,1
+2110856,São Francisco do Brejão,MA,1
+2110906,São Francisco do Maranhão,MA,1
+2111003,São João Batista,MA,2
+2111029,São João do Carú,MA,1
+2111052,São João do Paraíso,MA,1
+2111078,São João do Soter,MA,2
+2111102,São João dos Patos,MA,3
+2111201,São José de Ribamar,MA,3
+2111250,São José dos Basílios,MA,1
+2111300,São Luís,MA,3
+2111409,São Luís Gonzaga do Maranhão,MA,2
+2111508,São Mateus do Maranhão,MA,2
+2111532,São Pedro da Água Branca,MA,1
+2111573,São Pedro dos Crentes,MA,3
+2111607,São Raimundo das Mangabeiras,MA,3
+2111631,São Raimundo do Doca Bezerra,MA,1
+2111672,São Roberto,MA,1
+2111706,São Vicente Ferrer,MA,2
+2111722,Satubinha,MA,1
+2111748,Senador Alexandre Costa,MA,1
+2111763,Senador La Rocque,MA,1
+2111789,Serrano do Maranhão,MA,1
+2111805,Sítio Novo,MA,2
+2111904,Sucupira do Norte,MA,1
+2111953,Sucupira do Riachão,MA,1
+2112001,Tasso Fragoso,MA,3
+2112100,Timbiras,MA,2
+2112209,Timon,MA,3
+2112233,Trizidela do Vale,MA,3
+2112274,Tufilândia,MA,1
+2112308,Tuntum,MA,1
+2112407,Turiaçu,MA,1
+2112456,Turilândia,MA,1
+2112506,Tutóia,MA,1
+2112605,Urbano Santos,MA,1
+2112704,Vargem Grande,MA,1
+2112803,Viana,MA,3
+2112852,Vila Nova dos Martírios,MA,1
+2112902,Vitória do Mearim,MA,1
+2113009,Vitorino Freire,MA,2
+2114007,Zé Doca,MA,1
+2200053,Acauã,PI,1
+2200103,Agricolândia,PI,1
+2200202,Água Branca,PI,3
+2200251,Alagoinha do Piauí,PI,2
+2200277,Alegrete do Piauí,PI,2
+2200301,Alto Longá,PI,2
+2200400,Altos,PI,3
+2200459,Alvorada do Gurguéia,PI,2
+2200509,Amarante,PI,1
+2200608,Angical do Piauí,PI,3
+2200707,Anísio de Abreu,PI,2
+2200806,Antônio Almeida,PI,3
+2200905,Aroazes,PI,2
+2200954,Aroeiras do Itaim,PI,1
+2201002,Arraial,PI,1
+2201051,Assunção do Piauí,PI,1
+2201101,Avelino Lopes,PI,1
+2201150,Baixa Grande do Ribeiro,PI,3
+2201176,Barra D'Alcântara,PI,2
+2201200,Barras,PI,2
+2201309,Barreiras do Piauí,PI,1
+2201408,Barro Duro,PI,2
+2201507,Batalha,PI,1
+2201556,Bela Vista do Piauí,PI,2
+2201572,Belém do Piauí,PI,1
+2201606,Beneditinos,PI,1
+2201705,Bertolínia,PI,3
+2201739,Betânia do Piauí,PI,1
+2201770,Boa Hora,PI,2
+2201804,Bocaina,PI,3
+2201903,Bom Jesus,PI,3
+2201919,Bom Princípio do Piauí,PI,1
+2201929,Bonfim do Piauí,PI,1
+2201945,Boqueirão do Piauí,PI,1
+2201960,Brasileira,PI,1
+2201988,Brejo do Piauí,PI,1
+2202000,Buriti dos Lopes,PI,1
+2202026,Buriti dos Montes,PI,2
+2202059,Cabeceiras do Piauí,PI,2
+2202075,Cajazeiras do Piauí,PI,2
+2202083,Cajueiro da Praia,PI,2
+2202091,Caldeirão Grande do Piauí,PI,1
+2202109,Campinas do Piauí,PI,1
+2202117,Campo Alegre do Fidalgo,PI,1
+2202133,Campo Grande do Piauí,PI,2
+2202174,Campo Largo do Piauí,PI,1
+2202208,Campo Maior,PI,3
+2202251,Canavieira,PI,2
+2202307,Canto do Buriti,PI,3
+2202406,Capitão de Campos,PI,1
+2202455,Capitão Gervásio Oliveira,PI,1
+2202505,Caracol,PI,1
+2202539,Caraúbas do Piauí,PI,2
+2202554,Caridade do Piauí,PI,2
+2202604,Castelo do Piauí,PI,2
+2202653,Caxingó,PI,2
+2202703,Cocal,PI,1
+2202711,Cocal de Telha,PI,2
+2202729,Cocal dos Alves,PI,1
+2202737,Coivaras,PI,2
+2202752,Colônia do Gurguéia,PI,3
+2202778,Colônia do Piauí,PI,2
+2202802,Conceição do Canindé,PI,1
+2202851,Coronel José Dias,PI,2
+2202901,Corrente,PI,3
+2203008,Cristalândia do Piauí,PI,2
+2203107,Cristino Castro,PI,2
+2203206,Curimatá,PI,3
+2203230,Currais,PI,1
+2203255,Curralinhos,PI,1
+2203271,Curral Novo do Piauí,PI,1
+2203305,Demerval Lobão,PI,3
+2203354,Dirceu Arcoverde,PI,1
+2203404,Dom Expedito Lopes,PI,3
+2203420,Domingos Mourão,PI,1
+2203453,Dom Inocêncio,PI,1
+2203503,Elesbão Veloso,PI,2
+2203602,Eliseu Martins,PI,3
+2203701,Esperantina,PI,3
+2203750,Fartura do Piauí,PI,1
+2203800,Flores do Piauí,PI,1
+2203859,Floresta do Piauí,PI,1
+2203909,Floriano,PI,3
+2204006,Francinópolis,PI,1
+2204105,Francisco Ayres,PI,1
+2204154,Francisco Macedo,PI,1
+2204204,Francisco Santos,PI,3
+2204303,Fronteiras,PI,2
+2204352,Geminiano,PI,1
+2204402,Gilbués,PI,3
+2204501,Guadalupe,PI,3
+2204550,Guaribas,PI,1
+2204600,Hugo Napoleão,PI,2
+2204659,Ilha Grande,PI,1
+2204709,Inhuma,PI,2
+2204808,Ipiranga do Piauí,PI,2
+2204907,Isaías Coelho,PI,1
+2205003,Itainópolis,PI,2
+2205102,Itaueira,PI,1
+2205151,Jacobina do Piauí,PI,2
+2205201,Jaicós,PI,2
+2205250,Jardim do Mulato,PI,1
+2205276,Jatobá do Piauí,PI,2
+2205300,Jerumenha,PI,3
+2205359,João Costa,PI,2
+2205409,Joaquim Pires,PI,1
+2205458,Joca Marques,PI,1
+2205508,José de Freitas,PI,1
+2205516,Juazeiro do Piauí,PI,1
+2205524,Júlio Borges,PI,1
+2205532,Jurema,PI,2
+2205540,Lagoinha do Piauí,PI,2
+2205557,Lagoa Alegre,PI,2
+2205565,Lagoa do Barro do Piauí,PI,2
+2205573,Lagoa de São Francisco,PI,2
+2205581,Lagoa do Piauí,PI,2
+2205599,Lagoa do Sítio,PI,2
+2205607,Landri Sales,PI,3
+2205706,Luís Correia,PI,2
+2205805,Luzilândia,PI,2
+2205854,Madeiro,PI,2
+2205904,Manoel Emídio,PI,2
+2205953,Marcolândia,PI,2
+2206001,Marcos Parente,PI,3
+2206050,Massapê do Piauí,PI,2
+2206100,Matias Olímpio,PI,1
+2206209,Miguel Alves,PI,1
+2206308,Miguel Leão,PI,1
+2206357,Milton Brandão,PI,2
+2206407,Monsenhor Gil,PI,2
+2206506,Monsenhor Hipólito,PI,2
+2206605,Monte Alegre do Piauí,PI,1
+2206654,Morro Cabeça no Tempo,PI,1
+2206670,Morro do Chapéu do Piauí,PI,1
+2206696,Murici dos Portelas,PI,1
+2206704,Nazaré do Piauí,PI,1
+2206720,Nazária,PI,1
+2206753,Nossa Senhora de Nazaré,PI,2
+2206803,Nossa Senhora dos Remédios,PI,1
+2206902,Novo Oriente do Piauí,PI,1
+2206951,Novo Santo Antônio,PI,1
+2207009,Oeiras,PI,3
+2207108,Olho D'Água do Piauí,PI,1
+2207207,Padre Marcos,PI,2
+2207306,Paes Landim,PI,2
+2207355,Pajeú do Piauí,PI,3
+2207405,Palmeira do Piauí,PI,2
+2207504,Palmeirais,PI,1
+2207553,Paquetá,PI,2
+2207603,Parnaguá,PI,1
+2207702,Parnaíba,PI,3
+2207751,Passagem Franca do Piauí,PI,2
+2207777,Patos do Piauí,PI,2
+2207793,Pau D'Arco do Piauí,PI,2
+2207801,Paulistana,PI,1
+2207850,Pavussu,PI,1
+2207900,Pedro II,PI,1
+2207934,Pedro Laurentino,PI,1
+2207959,Nova Santa Rita,PI,2
+2208007,Picos,PI,3
+2208106,Pimenteiras,PI,1
+2208205,Pio IX,PI,2
+2208304,Piracuruca,PI,1
+2208403,Piripiri,PI,3
+2208502,Porto,PI,2
+2208551,Porto Alegre do Piauí,PI,1
+2208601,Prata do Piauí,PI,1
+2208650,Queimada Nova,PI,1
+2208700,Redenção do Gurguéia,PI,3
+2208809,Regeneração,PI,2
+2208858,Riacho Frio,PI,1
+2208874,Ribeira do Piauí,PI,1
+2208908,Ribeiro Gonçalves,PI,3
+2209005,Rio Grande do Piauí,PI,1
+2209104,Santa Cruz do Piauí,PI,3
+2209153,Santa Cruz dos Milagres,PI,2
+2209203,Santa Filomena,PI,3
+2209302,Santa Luz,PI,1
+2209351,Santana do Piauí,PI,2
+2209377,Santa Rosa do Piauí,PI,2
+2209401,Santo Antônio de Lisboa,PI,1
+2209450,Santo Antônio dos Milagres,PI,1
+2209500,Santo Inácio do Piauí,PI,1
+2209559,São Braz do Piauí,PI,1
+2209609,São Félix do Piauí,PI,3
+2209658,São Francisco de Assis do Piauí,PI,2
+2209708,São Francisco do Piauí,PI,2
+2209757,São Gonçalo do Gurguéia,PI,1
+2209807,São Gonçalo do Piauí,PI,3
+2209856,São João da Canabrava,PI,2
+2209872,São João da Fronteira,PI,1
+2209906,São João da Serra,PI,1
+2209955,São João da Varjota,PI,1
+2209971,São João do Arraial,PI,2
+2210003,São João do Piauí,PI,3
+2210052,São José do Divino,PI,2
+2210102,São José do Peixe,PI,2
+2210201,São José do Piauí,PI,2
+2210300,São Julião,PI,1
+2210359,São Lourenço do Piauí,PI,2
+2210375,São Luis do Piauí,PI,2
+2210383,São Miguel da Baixa Grande,PI,1
+2210391,São Miguel do Fidalgo,PI,1
+2210409,São Miguel do Tapuio,PI,2
+2210508,São Pedro do Piauí,PI,2
+2210607,São Raimundo Nonato,PI,3
+2210623,Sebastião Barros,PI,2
+2210631,Sebastião Leal,PI,2
+2210656,Sigefredo Pacheco,PI,1
+2210706,Simões,PI,2
+2210805,Simplício Mendes,PI,3
+2210904,Socorro do Piauí,PI,2
+2210938,Sussuapara,PI,1
+2210953,Tamboril do Piauí,PI,1
+2210979,Tanque do Piauí,PI,3
+2211001,Teresina,PI,3
+2211100,União,PI,2
+2211209,Uruçuí,PI,3
+2211308,Valença do Piauí,PI,3
+2211357,Várzea Branca,PI,1
+2211407,Várzea Grande,PI,3
+2211506,Vera Mendes,PI,1
+2211605,Vila Nova do Piauí,PI,1
+2211704,Wall Ferraz,PI,2
+2300101,Abaiara,CE,2
+2300150,Acarape,CE,2
+2300200,Acaraú,CE,1
+2300309,Acopiara,CE,2
+2300408,Aiuaba,CE,2
+2300507,Alcântaras,CE,2
+2300606,Altaneira,CE,2
+2300705,Alto Santo,CE,2
+2300754,Amontada,CE,2
+2300804,Antonina do Norte,CE,2
+2300903,Apuiarés,CE,2
+2301000,Aquiraz,CE,3
+2301109,Aracati,CE,3
+2301208,Aracoiaba,CE,2
+2301257,Ararendá,CE,2
+2301307,Araripe,CE,2
+2301406,Aratuba,CE,3
+2301505,Arneiroz,CE,2
+2301604,Assaré,CE,2
+2301703,Aurora,CE,2
+2301802,Baixio,CE,2
+2301851,Banabuiú,CE,2
+2301901,Barbalha,CE,3
+2301950,Barreira,CE,2
+2302008,Barro,CE,2
+2302057,Barroquinha,CE,2
+2302107,Baturité,CE,3
+2302206,Beberibe,CE,2
+2302305,Bela Cruz,CE,2
+2302404,Boa Viagem,CE,1
+2302503,Brejo Santo,CE,3
+2302602,Camocim,CE,3
+2302701,Campos Sales,CE,2
+2302800,Canindé,CE,2
+2302909,Capistrano,CE,2
+2303006,Caridade,CE,2
+2303105,Cariré,CE,2
+2303204,Caririaçu,CE,2
+2303303,Cariús,CE,2
+2303402,Carnaubal,CE,2
+2303501,Cascavel,CE,3
+2303600,Catarina,CE,2
+2303659,Catunda,CE,2
+2303709,Caucaia,CE,3
+2303808,Cedro,CE,2
+2303907,Chaval,CE,2
+2303931,Choró,CE,2
+2303956,Chorozinho,CE,2
+2304004,Coreaú,CE,1
+2304103,Crateús,CE,3
+2304202,Crato,CE,3
+2304236,Croatá,CE,2
+2304251,Cruz,CE,3
+2304269,Deputado Irapuan Pinheiro,CE,2
+2304277,Ereré,CE,2
+2304285,Eusébio,CE,3
+2304301,Farias Brito,CE,2
+2304350,Forquilha,CE,1
+2304400,Fortaleza,CE,3
+2304459,Fortim,CE,3
+2304509,Frecheirinha,CE,2
+2304608,General Sampaio,CE,2
+2304657,Graça,CE,1
+2304707,Granja,CE,2
+2304806,Granjeiro,CE,2
+2304905,Groaíras,CE,2
+2304954,Guaiúba,CE,2
+2305001,Guaraciaba do Norte,CE,2
+2305100,Guaramiranga,CE,2
+2305209,Hidrolândia,CE,2
+2305233,Horizonte,CE,3
+2305266,Ibaretama,CE,2
+2305308,Ibiapina,CE,2
+2305332,Ibicuitinga,CE,2
+2305357,Icapuí,CE,2
+2305407,Icó,CE,1
+2305506,Iguatu,CE,3
+2305605,Independência,CE,2
+2305654,Ipaporanga,CE,2
+2305704,Ipaumirim,CE,2
+2305803,Ipu,CE,2
+2305902,Ipueiras,CE,2
+2306009,Iracema,CE,2
+2306108,Irauçuba,CE,2
+2306207,Itaiçaba,CE,3
+2306256,Itaitinga,CE,3
+2306306,Itapajé,CE,2
+2306405,Itapipoca,CE,3
+2306504,Itapiúna,CE,2
+2306553,Itarema,CE,2
+2306603,Itatira,CE,2
+2306702,Jaguaretama,CE,2
+2306801,Jaguaribara,CE,3
+2306900,Jaguaribe,CE,3
+2307007,Jaguaruana,CE,2
+2307106,Jardim,CE,2
+2307205,Jati,CE,2
+2307254,Jijoca de Jericoacoara,CE,3
+2307304,Juazeiro do Norte,CE,3
+2307403,Jucás,CE,2
+2307502,Lavras da Mangabeira,CE,2
+2307601,Limoeiro do Norte,CE,3
+2307635,Madalena,CE,2
+2307650,Maracanaú,CE,3
+2307700,Maranguape,CE,3
+2307809,Marco,CE,2
+2307908,Martinópole,CE,2
+2308005,Massapê,CE,2
+2308104,Mauriti,CE,2
+2308203,Meruoca,CE,2
+2308302,Milagres,CE,2
+2308351,Milhã,CE,2
+2308377,Miraíma,CE,2
+2308401,Missão Velha,CE,2
+2308500,Mombaça,CE,2
+2308609,Monsenhor Tabosa,CE,2
+2308708,Morada Nova,CE,3
+2308807,Moraújo,CE,2
+2308906,Morrinhos,CE,2
+2309003,Mucambo,CE,2
+2309102,Mulungu,CE,3
+2309201,Nova Olinda,CE,2
+2309300,Nova Russas,CE,2
+2309409,Novo Oriente,CE,2
+2309458,Ocara,CE,2
+2309508,Orós,CE,2
+2309607,Pacajus,CE,3
+2309706,Pacatuba,CE,3
+2309805,Pacoti,CE,2
+2309904,Pacujá,CE,2
+2310001,Palhano,CE,2
+2310100,Palmácia,CE,1
+2310209,Paracuru,CE,3
+2310258,Paraipaba,CE,3
+2310308,Parambu,CE,2
+2310407,Paramoti,CE,2
+2310506,Pedra Branca,CE,2
+2310605,Penaforte,CE,3
+2310704,Pentecoste,CE,2
+2310803,Pereiro,CE,2
+2310852,Pindoretama,CE,3
+2310902,Piquet Carneiro,CE,2
+2310951,Pires Ferreira,CE,2
+2311009,Poranga,CE,2
+2311108,Porteiras,CE,2
+2311207,Potengi,CE,2
+2311231,Potiretama,CE,2
+2311264,Quiterianópolis,CE,2
+2311306,Quixadá,CE,3
+2311355,Quixelô,CE,2
+2311405,Quixeramobim,CE,3
+2311504,Quixeré,CE,2
+2311603,Redenção,CE,2
+2311702,Reriutaba,CE,2
+2311801,Russas,CE,3
+2311900,Saboeiro,CE,2
+2311959,Salitre,CE,2
+2312007,Santana do Acaraú,CE,2
+2312106,Santana do Cariri,CE,2
+2312205,Santa Quitéria,CE,2
+2312304,São Benedito,CE,2
+2312403,São Gonçalo do Amarante,CE,3
+2312502,São João do Jaguaribe,CE,3
+2312601,São Luís do Curu,CE,2
+2312700,Senador Pompeu,CE,2
+2312809,Senador Sá,CE,2
+2312908,Sobral,CE,3
+2313005,Solonópole,CE,2
+2313104,Tabuleiro do Norte,CE,3
+2313203,Tamboril,CE,2
+2313252,Tarrafas,CE,2
+2313302,Tauá,CE,3
+2313351,Tejuçuoca,CE,2
+2313401,Tianguá,CE,3
+2313500,Trairi,CE,2
+2313559,Tururu,CE,2
+2313609,Ubajara,CE,3
+2313708,Umari,CE,2
+2313757,Umirim,CE,2
+2313807,Uruburetama,CE,2
+2313906,Uruoca,CE,2
+2313955,Varjota,CE,2
+2314003,Várzea Alegre,CE,2
+2314102,Viçosa do Ceará,CE,2
+2400109,Acari,RN,3
+2400208,Assú,RN,3
+2400307,Afonso Bezerra,RN,1
+2400406,Água Nova,RN,2
+2400505,Alexandria,RN,1
+2400604,Almino Afonso,RN,1
+2400703,Alto do Rodrigues,RN,3
+2400802,Angicos,RN,3
+2400901,Antônio Martins,RN,1
+2401008,Apodi,RN,3
+2401107,Areia Branca,RN,3
+2401206,Arez,RN,2
+2401305,Campo Grande,RN,1
+2401404,Baía Formosa,RN,2
+2401453,Baraúna,RN,1
+2401503,Barcelona,RN,1
+2401602,Bento Fernandes,RN,1
+2401651,Bodó,RN,1
+2401701,Bom Jesus,RN,1
+2401800,Brejinho,RN,2
+2401859,Caiçara do Norte,RN,2
+2401909,Caiçara do Rio do Vento,RN,2
+2402006,Caicó,RN,3
+2402105,Campo Redondo,RN,1
+2402204,Canguaretama,RN,1
+2402303,Caraúbas,RN,3
+2402402,Carnaúba dos Dantas,RN,3
+2402501,Carnaubais,RN,2
+2402600,Ceará-Mirim,RN,2
+2402709,Cerro Corá,RN,2
+2402808,Coronel Ezequiel,RN,1
+2402907,Coronel João Pessoa,RN,2
+2403004,Cruzeta,RN,3
+2403103,Currais Novos,RN,3
+2403202,Doutor Severiano,RN,1
+2403251,Parnamirim,RN,3
+2403301,Encanto,RN,3
+2403400,Equador,RN,3
+2403509,Espírito Santo,RN,2
+2403608,Extremoz,RN,3
+2403707,Felipe Guerra,RN,3
+2403756,Fernando Pedroza,RN,1
+2403806,Florânia,RN,3
+2403905,Francisco Dantas,RN,2
+2404002,Frutuoso Gomes,RN,2
+2404101,Galinhos,RN,3
+2404200,Goianinha,RN,3
+2404309,Governador Dix-Sept Rosado,RN,1
+2404408,Grossos,RN,3
+2404507,Guamaré,RN,3
+2404606,Ielmo Marinho,RN,1
+2404705,Ipanguaçu,RN,2
+2404804,Ipueira,RN,3
+2404853,Itajá,RN,1
+2404903,Itaú,RN,1
+2405009,Jaçanã,RN,2
+2405108,Jandaíra,RN,1
+2405207,Janduís,RN,2
+2405306,Januário Cicco,RN,1
+2405405,Japi,RN,1
+2405504,Jardim de Angicos,RN,1
+2405603,Jardim de Piranhas,RN,2
+2405702,Jardim do Seridó,RN,3
+2405801,João Câmara,RN,1
+2405900,João Dias,RN,1
+2406007,José da Penha,RN,2
+2406106,Jucurutu,RN,1
+2406155,Jundiá,RN,2
+2406205,Lagoa d'Anta,RN,1
+2406304,Lagoa de Pedras,RN,1
+2406403,Lagoa de Velhos,RN,1
+2406502,Lagoa Nova,RN,2
+2406601,Lagoa Salgada,RN,1
+2406700,Lajes,RN,1
+2406809,Lajes Pintadas,RN,2
+2406908,Lucrécia,RN,3
+2407005,Luís Gomes,RN,2
+2407104,Macaíba,RN,3
+2407203,Macau,RN,3
+2407252,Major Sales,RN,1
+2407302,Marcelino Vieira,RN,2
+2407401,Martins,RN,3
+2407500,Maxaranguape,RN,1
+2407609,Messias Targino,RN,1
+2407708,Montanhas,RN,1
+2407807,Monte Alegre,RN,1
+2407906,Monte das Gameleiras,RN,1
+2408003,Mossoró,RN,3
+2408102,Natal,RN,3
+2408201,Nísia Floresta,RN,3
+2408300,Nova Cruz,RN,1
+2408409,Olho d'Água do Borges,RN,1
+2408508,Ouro Branco,RN,3
+2408607,Paraná,RN,2
+2408706,Paraú,RN,1
+2408805,Parazinho,RN,1
+2408904,Parelhas,RN,3
+2408953,Rio do Fogo,RN,1
+2409100,Passa e Fica,RN,2
+2409209,Passagem,RN,1
+2409308,Patu,RN,1
+2409332,Santa Maria,RN,1
+2409407,Pau dos Ferros,RN,3
+2409506,Pedra Grande,RN,1
+2409605,Pedra Preta,RN,1
+2409704,Pedro Avelino,RN,1
+2409803,Pedro Velho,RN,2
+2409902,Pendências,RN,2
+2410009,Pilões,RN,1
+2410108,Poço Branco,RN,2
+2410207,Portalegre,RN,1
+2410256,Porto do Mangue,RN,1
+2410306,Serra Caiada,RN,1
+2410405,Pureza,RN,1
+2410504,Rafael Fernandes,RN,2
+2410603,Rafael Godeiro,RN,3
+2410702,Riacho da Cruz,RN,1
+2410801,Riacho de Santana,RN,1
+2410900,Riachuelo,RN,1
+2411007,Rodolfo Fernandes,RN,1
+2411056,Tibau,RN,3
+2411106,Ruy Barbosa,RN,1
+2411205,Santa Cruz,RN,3
+2411403,Santana do Matos,RN,2
+2411429,Santana do Seridó,RN,3
+2411502,Santo Antônio,RN,1
+2411601,São Bento do Norte,RN,1
+2411700,São Bento do Trairí,RN,1
+2411809,São Fernando,RN,3
+2411908,São Francisco do Oeste,RN,3
+2412005,São Gonçalo do Amarante,RN,3
+2412104,São João do Sabugi,RN,3
+2412203,São José de Mipibu,RN,3
+2412302,São José do Campestre,RN,2
+2412401,São José do Seridó,RN,3
+2412500,São Miguel,RN,2
+2412559,São Miguel do Gostoso,RN,1
+2412609,São Paulo do Potengi,RN,3
+2412708,São Pedro,RN,1
+2412807,São Rafael,RN,1
+2412906,São Tomé,RN,2
+2413003,São Vicente,RN,2
+2413102,Senador Elói de Souza,RN,1
+2413201,Senador Georgino Avelino,RN,1
+2413300,Serra de São Bento,RN,1
+2413359,Serra do Mel,RN,2
+2413409,Serra Negra do Norte,RN,1
+2413508,Serrinha,RN,1
+2413557,Serrinha dos Pintos,RN,1
+2413607,Severiano Melo,RN,3
+2413706,Sítio Novo,RN,1
+2413805,Taboleiro Grande,RN,1
+2413904,Taipu,RN,2
+2414001,Tangará,RN,1
+2414100,Tenente Ananias,RN,1
+2414159,Tenente Laurentino Cruz,RN,3
+2414209,Tibau do Sul,RN,3
+2414308,Timbaúba dos Batistas,RN,3
+2414407,Touros,RN,1
+2414456,Triunfo Potiguar,RN,1
+2414506,Umarizal,RN,3
+2414605,Upanema,RN,1
+2414704,Várzea,RN,2
+2414753,Venha-Ver,RN,1
+2414803,Vera Cruz,RN,1
+2414902,Viçosa,RN,3
+2415008,Vila Flor,RN,1
+2500106,Água Branca,PB,1
+2500205,Aguiar,PB,1
+2500304,Alagoa Grande,PB,2
+2500403,Alagoa Nova,PB,1
+2500502,Alagoinha,PB,2
+2500536,Alcantil,PB,2
+2500577,Algodão de Jandaíra,PB,1
+2500601,Alhandra,PB,1
+2500700,São João do Rio do Peixe,PB,2
+2500734,Amparo,PB,1
+2500775,Aparecida,PB,2
+2500809,Araçagi,PB,1
+2500908,Arara,PB,1
+2501005,Araruna,PB,1
+2501104,Areia,PB,2
+2501153,Areia de Baraúnas,PB,1
+2501203,Areial,PB,1
+2501302,Aroeiras,PB,1
+2501351,Assunção,PB,2
+2501401,Baía da Traição,PB,1
+2501500,Bananeiras,PB,1
+2501534,Baraúna,PB,2
+2501575,Barra de Santana,PB,2
+2501609,Barra de Santa Rosa,PB,2
+2501708,Barra de São Miguel,PB,1
+2501807,Bayeux,PB,3
+2501906,Belém,PB,1
+2502003,Belém do Brejo do Cruz,PB,1
+2502052,Bernardino Batista,PB,1
+2502102,Boa Ventura,PB,1
+2502151,Boa Vista,PB,3
+2502201,Bom Jesus,PB,1
+2502300,Bom Sucesso,PB,1
+2502409,Bonito de Santa Fé,PB,1
+2502508,Boqueirão,PB,1
+2502607,Igaracy,PB,1
+2502706,Borborema,PB,1
+2502805,Brejo do Cruz,PB,1
+2502904,Brejo dos Santos,PB,3
+2503001,Caaporã,PB,1
+2503100,Cabaceiras,PB,3
+2503209,Cabedelo,PB,3
+2503308,Cachoeira dos Índios,PB,1
+2503407,Cacimba de Areia,PB,1
+2503506,Cacimba de Dentro,PB,1
+2503555,Cacimbas,PB,1
+2503605,Caiçara,PB,2
+2503704,Cajazeiras,PB,3
+2503753,Cajazeirinhas,PB,1
+2503803,Caldas Brandão,PB,1
+2503902,Camalaú,PB,1
+2504009,Campina Grande,PB,3
+2504033,Capim,PB,1
+2504074,Caraúbas,PB,2
+2504108,Carrapateira,PB,1
+2504157,Casserengue,PB,1
+2504207,Catingueira,PB,1
+2504306,Catolé do Rocha,PB,3
+2504355,Caturité,PB,1
+2504405,Conceição,PB,1
+2504504,Condado,PB,1
+2504603,Conde,PB,3
+2504702,Congo,PB,1
+2504801,Coremas,PB,2
+2504850,Coxixola,PB,2
+2504900,Cruz do Espírito Santo,PB,1
+2505006,Cubati,PB,1
+2505105,Cuité,PB,2
+2505204,Cuitegi,PB,1
+2505238,Cuité de Mamanguape,PB,1
+2505279,Curral de Cima,PB,1
+2505303,Curral Velho,PB,1
+2505352,Damião,PB,1
+2505402,Desterro,PB,1
+2505501,Vista Serrana,PB,1
+2505600,Diamante,PB,1
+2505709,Dona Inês,PB,1
+2505808,Duas Estradas,PB,2
+2505907,Emas,PB,2
+2506004,Esperança,PB,3
+2506103,Fagundes,PB,1
+2506202,Frei Martinho,PB,2
+2506251,Gado Bravo,PB,1
+2506301,Guarabira,PB,3
+2506400,Gurinhém,PB,1
+2506509,Gurjão,PB,2
+2506608,Ibiara,PB,1
+2506707,Imaculada,PB,1
+2506806,Ingá,PB,1
+2506905,Itabaiana,PB,1
+2507002,Itaporanga,PB,3
+2507101,Itapororoca,PB,1
+2507200,Itatuba,PB,1
+2507309,Jacaraú,PB,1
+2507408,Jericó,PB,1
+2507507,João Pessoa,PB,3
+2507606,Juarez Távora,PB,1
+2507705,Juazeirinho,PB,2
+2507804,Junco do Seridó,PB,2
+2507903,Juripiranga,PB,2
+2508000,Juru,PB,1
+2508109,Lagoa,PB,1
+2508208,Lagoa de Dentro,PB,2
+2508307,Lagoa Seca,PB,3
+2508406,Lastro,PB,1
+2508505,Livramento,PB,1
+2508554,Logradouro,PB,1
+2508604,Lucena,PB,2
+2508703,Mãe d'Água,PB,2
+2508802,Malta,PB,1
+2508901,Mamanguape,PB,2
+2509008,Manaíra,PB,1
+2509057,Marcação,PB,1
+2509107,Mari,PB,2
+2509156,Marizópolis,PB,2
+2509206,Massaranduba,PB,1
+2509305,Mataraca,PB,1
+2509339,Matinhas,PB,1
+2509370,Mato Grosso,PB,1
+2509396,Maturéia,PB,2
+2509404,Mogeiro,PB,2
+2509503,Montadas,PB,1
+2509602,Monte Horebe,PB,1
+2509701,Monteiro,PB,3
+2509800,Mulungu,PB,2
+2509909,Natuba,PB,1
+2510006,Nazarezinho,PB,2
+2510105,Nova Floresta,PB,2
+2510204,Nova Olinda,PB,1
+2510303,Nova Palmeira,PB,2
+2510402,Olho d'Água,PB,1
+2510501,Olivedos,PB,1
+2510600,Ouro Velho,PB,1
+2510659,Parari,PB,2
+2510709,Passagem,PB,1
+2510808,Patos,PB,3
+2510907,Paulista,PB,1
+2511004,Pedra Branca,PB,1
+2511103,Pedra Lavrada,PB,2
+2511202,Pedras de Fogo,PB,2
+2511301,Piancó,PB,3
+2511400,Picuí,PB,2
+2511509,Pilar,PB,1
+2511608,Pilões,PB,1
+2511707,Pilõezinhos,PB,1
+2511806,Pirpirituba,PB,1
+2511905,Pitimbu,PB,1
+2512002,Pocinhos,PB,2
+2512036,Poço Dantas,PB,1
+2512077,Poço de José de Moura,PB,2
+2512101,Pombal,PB,3
+2512200,Prata,PB,1
+2512309,Princesa Isabel,PB,3
+2512408,Puxinanã,PB,1
+2512507,Queimadas,PB,3
+2512606,Quixaba,PB,1
+2512705,Remígio,PB,3
+2512721,Pedro Régis,PB,1
+2512747,Riachão,PB,1
+2512754,Riachão do Bacamarte,PB,1
+2512762,Riachão do Poço,PB,2
+2512788,Riacho de Santo Antônio,PB,1
+2512804,Riacho dos Cavalos,PB,1
+2512903,Rio Tinto,PB,3
+2513000,Salgadinho,PB,1
+2513109,Salgado de São Félix,PB,2
+2513158,Santa Cecília,PB,1
+2513208,Santa Cruz,PB,1
+2513307,Santa Helena,PB,3
+2513356,Santa Inês,PB,1
+2513406,Santa Luzia,PB,3
+2513505,Santana de Mangueira,PB,1
+2513604,Santana dos Garrotes,PB,1
+2513653,Joca Claudino,PB,1
+2513703,Santa Rita,PB,3
+2513802,Santa Teresinha,PB,1
+2513851,Santo André,PB,1
+2513901,São Bento,PB,1
+2513927,São Bentinho,PB,1
+2513943,São Domingos do Cariri,PB,3
+2513968,São Domingos,PB,1
+2513984,São Francisco,PB,1
+2514008,São João do Cariri,PB,3
+2514107,São João do Tigre,PB,1
+2514206,São José da Lagoa Tapada,PB,1
+2514305,São José de Caiana,PB,1
+2514404,São José de Espinharas,PB,1
+2514453,São José dos Ramos,PB,1
+2514503,São José de Piranhas,PB,1
+2514552,São José de Princesa,PB,1
+2514602,São José do Bonfim,PB,1
+2514651,São José do Brejo do Cruz,PB,1
+2514701,São José do Sabugi,PB,1
+2514800,São José dos Cordeiros,PB,2
+2514909,São Mamede,PB,3
+2515005,São Miguel de Taipu,PB,1
+2515104,São Sebastião de Lagoa de Roça,PB,1
+2515203,São Sebastião do Umbuzeiro,PB,1
+2515302,Sapé,PB,1
+2515401,São Vicente do Seridó,PB,1
+2515500,Serra Branca,PB,3
+2515609,Serra da Raiz,PB,2
+2515708,Serra Grande,PB,3
+2515807,Serra Redonda,PB,1
+2515906,Serraria,PB,1
+2515930,Sertãozinho,PB,3
+2515971,Sobrado,PB,2
+2516003,Solânea,PB,2
+2516102,Soledade,PB,2
+2516151,Sossêgo,PB,2
+2516201,Sousa,PB,3
+2516300,Sumé,PB,3
+2516409,Tacima,PB,1
+2516508,Taperoá,PB,2
+2516607,Tavares,PB,2
+2516706,Teixeira,PB,1
+2516755,Tenório,PB,1
+2516805,Triunfo,PB,1
+2516904,Uiraúna,PB,3
+2517001,Umbuzeiro,PB,1
+2517100,Várzea,PB,3
+2517209,Vieirópolis,PB,1
+2517407,Zabelê,PB,2
+2600054,Abreu e Lima,PE,3
+2600104,Afogados da Ingazeira,PE,3
+2600203,Afrânio,PE,1
+2600302,Agrestina,PE,2
+2600401,Água Preta,PE,1
+2600500,Águas Belas,PE,2
+2600609,Alagoinha,PE,2
+2600708,Aliança,PE,2
+2600807,Altinho,PE,2
+2600906,Amaraji,PE,2
+2601003,Angelim,PE,1
+2601052,Araçoiaba,PE,2
+2601102,Araripina,PE,1
+2601201,Arcoverde,PE,3
+2601300,Barra de Guabiraba,PE,2
+2601409,Barreiros,PE,2
+2601508,Belém de Maria,PE,1
+2601607,Belém do São Francisco,PE,3
+2601706,Belo Jardim,PE,3
+2601805,Betânia,PE,1
+2601904,Bezerros,PE,3
+2602001,Bodocó,PE,1
+2602100,Bom Conselho,PE,1
+2602209,Bom Jardim,PE,2
+2602308,Bonito,PE,2
+2602407,Brejão,PE,2
+2602506,Brejinho,PE,2
+2602605,Brejo da Madre de Deus,PE,1
+2602704,Buenos Aires,PE,1
+2602803,Buíque,PE,1
+2602902,Cabo de Santo Agostinho,PE,3
+2603009,Cabrobó,PE,2
+2603108,Cachoeirinha,PE,2
+2603207,Caetés,PE,1
+2603306,Calçado,PE,2
+2603405,Calumbi,PE,1
+2603454,Camaragibe,PE,3
+2603504,Camocim de São Félix,PE,1
+2603603,Camutanga,PE,2
+2603702,Canhotinho,PE,2
+2603801,Capoeiras,PE,2
+2603900,Carnaíba,PE,2
+2603926,Carnaubeira da Penha,PE,2
+2604007,Carpina,PE,3
+2604106,Caruaru,PE,3
+2604155,Casinhas,PE,2
+2604205,Catende,PE,2
+2604304,Cedro,PE,1
+2604403,Chã de Alegria,PE,2
+2604502,Chã Grande,PE,2
+2604601,Condado,PE,1
+2604700,Correntes,PE,1
+2604809,Cortês,PE,1
+2604908,Cumaru,PE,2
+2605004,Cupira,PE,1
+2605103,Custódia,PE,2
+2605152,Dormentes,PE,2
+2605202,Escada,PE,3
+2605301,Exu,PE,2
+2605400,Feira Nova,PE,2
+2605459,Fernando de Noronha,PE,3
+2605509,Ferreiros,PE,2
+2605608,Flores,PE,2
+2605707,Floresta,PE,3
+2605806,Frei Miguelinho,PE,1
+2605905,Gameleira,PE,2
+2606002,Garanhuns,PE,3
+2606101,Glória do Goitá,PE,2
+2606200,Goiana,PE,3
+2606309,Granito,PE,1
+2606408,Gravatá,PE,3
+2606507,Iati,PE,1
+2606606,Ibimirim,PE,1
+2606705,Ibirajuba,PE,1
+2606804,Igarassu,PE,3
+2606903,Iguaracy,PE,2
+2607000,Inajá,PE,1
+2607109,Ingazeira,PE,2
+2607208,Ipojuca,PE,3
+2607307,Ipubi,PE,1
+2607406,Itacuruba,PE,2
+2607505,Itaíba,PE,1
+2607604,Ilha de Itamaracá,PE,3
+2607653,Itambé,PE,1
+2607703,Itapetim,PE,3
+2607752,Itapissuma,PE,1
+2607802,Itaquitinga,PE,1
+2607901,Jaboatão dos Guararapes,PE,3
+2607950,Jaqueira,PE,1
+2608008,Jataúba,PE,2
+2608057,Jatobá,PE,3
+2608107,João Alfredo,PE,2
+2608206,Joaquim Nabuco,PE,2
+2608255,Jucati,PE,2
+2608305,Jupi,PE,2
+2608404,Jurema,PE,2
+2608453,Lagoa do Carro,PE,2
+2608503,Lagoa de Itaenga,PE,2
+2608602,Lagoa do Ouro,PE,2
+2608701,Lagoa dos Gatos,PE,2
+2608750,Lagoa Grande,PE,1
+2608800,Lajedo,PE,2
+2608909,Limoeiro,PE,3
+2609006,Macaparana,PE,2
+2609105,Machados,PE,2
+2609154,Manari,PE,1
+2609204,Maraial,PE,1
+2609303,Mirandiba,PE,1
+2609402,Moreno,PE,3
+2609501,Nazaré da Mata,PE,3
+2609600,Olinda,PE,3
+2609709,Orobó,PE,2
+2609808,Orocó,PE,1
+2609907,Ouricuri,PE,1
+2610004,Palmares,PE,3
+2610103,Palmeirina,PE,2
+2610202,Panelas,PE,2
+2610301,Paranatama,PE,2
+2610400,Parnamirim,PE,1
+2610509,Passira,PE,2
+2610608,Paudalho,PE,3
+2610707,Paulista,PE,3
+2610806,Pedra,PE,1
+2610905,Pesqueira,PE,3
+2611002,Petrolândia,PE,3
+2611101,Petrolina,PE,3
+2611200,Poção,PE,2
+2611309,Pombos,PE,1
+2611408,Primavera,PE,2
+2611507,Quipapá,PE,1
+2611533,Quixaba,PE,2
+2611606,Recife,PE,3
+2611705,Riacho das Almas,PE,2
+2611804,Ribeirão,PE,3
+2611903,Rio Formoso,PE,2
+2612000,Sairé,PE,2
+2612109,Salgadinho,PE,1
+2612208,Salgueiro,PE,3
+2612307,Saloá,PE,1
+2612406,Sanharó,PE,2
+2612455,Santa Cruz,PE,1
+2612471,Santa Cruz da Baixa Verde,PE,2
+2612505,Santa Cruz do Capibaribe,PE,3
+2612554,Santa Filomena,PE,1
+2612604,Santa Maria da Boa Vista,PE,2
+2612703,Santa Maria do Cambucá,PE,2
+2612802,Santa Terezinha,PE,1
+2612901,São Benedito do Sul,PE,1
+2613008,São Bento do Una,PE,1
+2613107,São Caitano,PE,2
+2613206,São João,PE,1
+2613305,São Joaquim do Monte,PE,2
+2613404,São José da Coroa Grande,PE,3
+2613503,São José do Belmonte,PE,2
+2613602,São José do Egito,PE,3
+2613701,São Lourenço da Mata,PE,3
+2613800,São Vicente Férrer,PE,2
+2613909,Serra Talhada,PE,3
+2614006,Serrita,PE,1
+2614105,Sertânia,PE,3
+2614204,Sirinhaém,PE,1
+2614303,Moreilândia,PE,1
+2614402,Solidão,PE,2
+2614501,Surubim,PE,3
+2614600,Tabira,PE,3
+2614709,Tacaimbó,PE,2
+2614808,Tacaratu,PE,2
+2614857,Tamandaré,PE,3
+2615003,Taquaritinga do Norte,PE,1
+2615102,Terezinha,PE,1
+2615201,Terra Nova,PE,3
+2615300,Timbaúba,PE,3
+2615409,Toritama,PE,2
+2615508,Tracunhaém,PE,2
+2615607,Trindade,PE,1
+2615706,Triunfo,PE,3
+2615805,Tupanatinga,PE,2
+2615904,Tuparetama,PE,3
+2616001,Venturosa,PE,2
+2616100,Verdejante,PE,1
+2616183,Vertente do Lério,PE,1
+2616209,Vertentes,PE,1
+2616308,Vicência,PE,3
+2616407,Vitória de Santo Antão,PE,3
+2616506,Xexéu,PE,2
+2700102,Água Branca,AL,1
+2700201,Anadia,AL,1
+2700300,Arapiraca,AL,3
+2700409,Atalaia,AL,2
+2700508,Barra de Santo Antônio,AL,2
+2700607,Barra de São Miguel,AL,3
+2700706,Batalha,AL,1
+2700805,Belém,AL,2
+2700904,Belo Monte,AL,1
+2701001,Boca da Mata,AL,1
+2701100,Branquinha,AL,1
+2701209,Cacimbinhas,AL,1
+2701308,Cajueiro,AL,2
+2701357,Campestre,AL,2
+2701407,Campo Alegre,AL,2
+2701506,Campo Grande,AL,1
+2701605,Canapi,AL,1
+2701704,Capela,AL,2
+2701803,Carneiros,AL,2
+2701902,Chã Preta,AL,1
+2702009,Coité do Nóia,AL,1
+2702108,Colônia Leopoldina,AL,2
+2702207,Coqueiro Seco,AL,2
+2702306,Coruripe,AL,3
+2702355,Craíbas,AL,2
+2702405,Delmiro Gouveia,AL,3
+2702504,Dois Riachos,AL,2
+2702553,Estrela de Alagoas,AL,1
+2702603,Feira Grande,AL,1
+2702702,Feliz Deserto,AL,1
+2702801,Flexeiras,AL,2
+2702900,Girau do Ponciano,AL,1
+2703007,Ibateguara,AL,2
+2703106,Igaci,AL,1
+2703205,Igreja Nova,AL,2
+2703304,Inhapi,AL,1
+2703403,Jacaré dos Homens,AL,2
+2703502,Jacuípe,AL,1
+2703601,Japaratinga,AL,2
+2703700,Jaramataia,AL,2
+2703759,Jequiá da Praia,AL,1
+2703809,Joaquim Gomes,AL,1
+2703908,Jundiá,AL,2
+2704005,Junqueiro,AL,2
+2704104,Lagoa da Canoa,AL,2
+2704203,Limoeiro de Anadia,AL,2
+2704302,Maceió,AL,3
+2704401,Major Isidoro,AL,2
+2704500,Maragogi,AL,3
+2704609,Maravilha,AL,1
+2704708,Marechal Deodoro,AL,3
+2704807,Maribondo,AL,1
+2704906,Mar Vermelho,AL,2
+2705002,Mata Grande,AL,1
+2705101,Matriz de Camaragibe,AL,1
+2705200,Messias,AL,1
+2705309,Minador do Negrão,AL,2
+2705408,Monteirópolis,AL,2
+2705507,Murici,AL,1
+2705606,Novo Lino,AL,1
+2705705,Olho d'Água das Flores,AL,2
+2705804,Olho d'Água do Casado,AL,1
+2705903,Olho d'Água Grande,AL,2
+2706000,Olivença,AL,1
+2706109,Ouro Branco,AL,1
+2706208,Palestina,AL,2
+2706307,Palmeira dos Índios,AL,3
+2706406,Pão de Açúcar,AL,2
+2706422,Pariconha,AL,2
+2706448,Paripueira,AL,3
+2706505,Passo de Camaragibe,AL,1
+2706604,Paulo Jacinto,AL,2
+2706703,Penedo,AL,3
+2706802,Piaçabuçu,AL,2
+2706901,Pilar,AL,2
+2707008,Pindoba,AL,1
+2707107,Piranhas,AL,2
+2707206,Poço das Trincheiras,AL,1
+2707305,Porto Calvo,AL,3
+2707404,Porto de Pedras,AL,2
+2707503,Porto Real do Colégio,AL,2
+2707602,Quebrangulo,AL,2
+2707701,Rio Largo,AL,3
+2707800,Roteiro,AL,1
+2707909,Santa Luzia do Norte,AL,2
+2708006,Santana do Ipanema,AL,2
+2708105,Santana do Mundaú,AL,2
+2708204,São Brás,AL,1
+2708303,São José da Laje,AL,2
+2708402,São José da Tapera,AL,1
+2708501,São Luís do Quitunde,AL,1
+2708600,São Miguel dos Campos,AL,3
+2708709,São Miguel dos Milagres,AL,3
+2708808,São Sebastião,AL,1
+2708907,Satuba,AL,3
+2708956,Senador Rui Palmeira,AL,1
+2709004,Tanque d'Arca,AL,1
+2709103,Taquarana,AL,2
+2709152,Teotônio Vilela,AL,2
+2709202,Traipu,AL,2
+2709301,União dos Palmares,AL,1
+2709400,Viçosa,AL,1
+2800100,Amparo do São Francisco,SE,2
+2800209,Aquidabã,SE,2
+2800308,Aracaju,SE,3
+2800407,Arauá,SE,2
+2800506,Areia Branca,SE,2
+2800605,Barra dos Coqueiros,SE,3
+2800670,Boquim,SE,2
+2800704,Brejo Grande,SE,2
+2801009,Campo do Brito,SE,2
+2801108,Canhoba,SE,2
+2801207,Canindé de São Francisco,SE,2
+2801306,Capela,SE,2
+2801405,Carira,SE,1
+2801504,Carmópolis,SE,3
+2801603,Cedro de São João,SE,3
+2801702,Cristinápolis,SE,2
+2801900,Cumbe,SE,2
+2802007,Divina Pastora,SE,2
+2802106,Estância,SE,3
+2802205,Feira Nova,SE,1
+2802304,Frei Paulo,SE,2
+2802403,Gararu,SE,2
+2802502,General Maynard,SE,2
+2802601,Graccho Cardoso,SE,1
+2802700,Ilha das Flores,SE,2
+2802809,Indiaroba,SE,1
+2802908,Itabaiana,SE,3
+2803005,Itabaianinha,SE,1
+2803104,Itabi,SE,1
+2803203,Itaporanga d'Ajuda,SE,2
+2803302,Japaratuba,SE,3
+2803401,Japoatã,SE,1
+2803500,Lagarto,SE,3
+2803609,Laranjeiras,SE,3
+2803708,Macambira,SE,2
+2803807,Malhada dos Bois,SE,1
+2803906,Malhador,SE,2
+2804003,Maruim,SE,2
+2804102,Moita Bonita,SE,2
+2804201,Monte Alegre de Sergipe,SE,2
+2804300,Muribeca,SE,2
+2804409,Neópolis,SE,1
+2804458,Nossa Senhora Aparecida,SE,2
+2804508,Nossa Senhora da Glória,SE,3
+2804607,Nossa Senhora das Dores,SE,2
+2804706,Nossa Senhora de Lourdes,SE,2
+2804805,Nossa Senhora do Socorro,SE,3
+2804904,Pacatuba,SE,1
+2805000,Pedra Mole,SE,2
+2805109,Pedrinhas,SE,2
+2805208,Pinhão,SE,2
+2805307,Pirambu,SE,3
+2805406,Poço Redondo,SE,1
+2805505,Poço Verde,SE,2
+2805604,Porto da Folha,SE,2
+2805703,Propriá,SE,3
+2805802,Riachão do Dantas,SE,2
+2805901,Riachuelo,SE,2
+2806008,Ribeirópolis,SE,2
+2806107,Rosário do Catete,SE,3
+2806206,Salgado,SE,1
+2806305,Santa Luzia do Itanhy,SE,2
+2806404,Santana do São Francisco,SE,1
+2806503,Santa Rosa de Lima,SE,2
+2806602,Santo Amaro das Brotas,SE,2
+2806701,São Cristóvão,SE,3
+2806800,São Domingos,SE,2
+2806909,São Francisco,SE,2
+2807006,São Miguel do Aleixo,SE,2
+2807105,Simão Dias,SE,3
+2807204,Siriri,SE,2
+2807303,Telha,SE,1
+2807402,Tobias Barreto,SE,2
+2807501,Tomar do Geru,SE,1
+2807600,Umbaúba,SE,3
+2900108,Abaíra,BA,3
+2900207,Abaré,BA,2
+2900306,Acajutiba,BA,2
+2900355,Adustina,BA,2
+2900405,Água Fria,BA,2
+2900504,Érico Cardoso,BA,2
+2900603,Aiquara,BA,2
+2900702,Alagoinhas,BA,3
+2900801,Alcobaça,BA,1
+2900900,Almadina,BA,2
+2901007,Amargosa,BA,3
+2901106,Amélia Rodrigues,BA,3
+2901155,América Dourada,BA,2
+2901205,Anagé,BA,2
+2901304,Andaraí,BA,2
+2901353,Andorinha,BA,2
+2901403,Angical,BA,1
+2901502,Anguera,BA,2
+2901601,Antas,BA,2
+2901700,Antônio Cardoso,BA,2
+2901809,Antônio Gonçalves,BA,2
+2901908,Aporá,BA,2
+2901957,Apuarema,BA,1
+2902005,Aracatu,BA,1
+2902054,Araçás,BA,2
+2902104,Araci,BA,1
+2902203,Aramari,BA,2
+2902252,Arataca,BA,2
+2902302,Aratuípe,BA,1
+2902401,Aurelino Leal,BA,2
+2902500,Baianópolis,BA,2
+2902609,Baixa Grande,BA,1
+2902658,Banzaê,BA,2
+2902708,Barra,BA,1
+2902807,Barra da Estiva,BA,3
+2902906,Barra do Choça,BA,2
+2903003,Barra do Mendes,BA,3
+2903102,Barra do Rocha,BA,1
+2903201,Barreiras,BA,3
+2903235,Barro Alto,BA,2
+2903276,Barrocas,BA,2
+2903300,Barro Preto,BA,2
+2903409,Belmonte,BA,2
+2903508,Belo Campo,BA,2
+2903607,Biritinga,BA,2
+2903706,Boa Nova,BA,2
+2903805,Boa Vista do Tupim,BA,2
+2903904,Bom Jesus da Lapa,BA,3
+2903953,Bom Jesus da Serra,BA,1
+2904001,Boninal,BA,2
+2904050,Bonito,BA,2
+2904100,Boquira,BA,2
+2904209,Botuporã,BA,1
+2904308,Brejões,BA,2
+2904407,Brejolândia,BA,1
+2904506,Brotas de Macaúbas,BA,2
+2904605,Brumado,BA,3
+2904704,Buerarema,BA,3
+2904753,Buritirama,BA,2
+2904803,Caatiba,BA,2
+2904852,Cabaceiras do Paraguaçu,BA,1
+2904902,Cachoeira,BA,3
+2905008,Caculé,BA,3
+2905107,Caém,BA,2
+2905156,Caetanos,BA,2
+2905206,Caetité,BA,3
+2905305,Cafarnaum,BA,2
+2905404,Cairu,BA,3
+2905503,Caldeirão Grande,BA,2
+2905602,Camacan,BA,3
+2905701,Camaçari,BA,3
+2905800,Camamu,BA,1
+2905909,Campo Alegre de Lourdes,BA,1
+2906006,Campo Formoso,BA,1
+2906105,Canápolis,BA,2
+2906204,Canarana,BA,1
+2906303,Canavieiras,BA,3
+2906402,Candeal,BA,1
+2906501,Candeias,BA,3
+2906600,Candiba,BA,1
+2906709,Cândido Sales,BA,2
+2906808,Cansanção,BA,2
+2906824,Canudos,BA,2
+2906857,Capela do Alto Alegre,BA,2
+2906873,Capim Grosso,BA,3
+2906899,Caraíbas,BA,1
+2906907,Caravelas,BA,2
+2907004,Cardeal da Silva,BA,2
+2907103,Carinhanha,BA,2
+2907202,Casa Nova,BA,1
+2907301,Castro Alves,BA,3
+2907400,Catolândia,BA,2
+2907509,Catu,BA,3
+2907558,Caturama,BA,1
+2907608,Central,BA,2
+2907707,Chorrochó,BA,2
+2907806,Cícero Dantas,BA,2
+2907905,Cipó,BA,3
+2908002,Coaraci,BA,3
+2908101,Cocos,BA,1
+2908200,Conceição da Feira,BA,3
+2908309,Conceição do Almeida,BA,3
+2908408,Conceição do Coité,BA,3
+2908507,Conceição do Jacuípe,BA,3
+2908606,Conde,BA,2
+2908705,Condeúba,BA,2
+2908804,Contendas do Sincorá,BA,1
+2908903,Coração de Maria,BA,3
+2909000,Cordeiros,BA,2
+2909109,Coribe,BA,2
+2909208,Coronel João Sá,BA,2
+2909307,Correntina,BA,3
+2909406,Cotegipe,BA,2
+2909505,Cravolândia,BA,2
+2909604,Crisópolis,BA,2
+2909703,Cristópolis,BA,2
+2909802,Cruz das Almas,BA,3
+2909901,Curaçá,BA,2
+2910008,Dário Meira,BA,1
+2910057,Dias d'Ávila,BA,3
+2910107,Dom Basílio,BA,2
+2910206,Dom Macedo Costa,BA,2
+2910305,Elísio Medrado,BA,1
+2910404,Encruzilhada,BA,2
+2910503,Entre Rios,BA,3
+2910602,Esplanada,BA,3
+2910701,Euclides da Cunha,BA,1
+2910727,Eunápolis,BA,3
+2910750,Fátima,BA,2
+2910776,Feira da Mata,BA,2
+2910800,Feira de Santana,BA,3
+2910859,Filadélfia,BA,2
+2910909,Firmino Alves,BA,2
+2911006,Floresta Azul,BA,2
+2911105,Formosa do Rio Preto,BA,3
+2911204,Gandu,BA,3
+2911253,Gavião,BA,3
+2911303,Gentio do Ouro,BA,2
+2911402,Glória,BA,2
+2911501,Gongogi,BA,2
+2911600,Governador Mangabeira,BA,3
+2911659,Guajeru,BA,2
+2911709,Guanambi,BA,3
+2911808,Guaratinga,BA,2
+2911857,Heliópolis,BA,2
+2911907,Iaçu,BA,2
+2912004,Ibiassucê,BA,3
+2912103,Ibicaraí,BA,3
+2912202,Ibicoara,BA,3
+2912301,Ibicuí,BA,2
+2912400,Ibipeba,BA,2
+2912509,Ibipitanga,BA,2
+2912608,Ibiquera,BA,2
+2912707,Ibirapitanga,BA,2
+2912806,Ibirapuã,BA,3
+2912905,Ibirataia,BA,1
+2913002,Ibitiara,BA,2
+2913101,Ibititá,BA,2
+2913200,Ibotirama,BA,3
+2913309,Ichu,BA,3
+2913408,Igaporã,BA,3
+2913457,Igrapiúna,BA,2
+2913507,Iguaí,BA,2
+2913606,Ilhéus,BA,3
+2913705,Inhambupe,BA,2
+2913804,Ipecaetá,BA,1
+2913903,Ipiaú,BA,3
+2914000,Ipirá,BA,2
+2914109,Ipupiara,BA,3
+2914208,Irajuba,BA,2
+2914307,Iramaia,BA,1
+2914406,Iraquara,BA,3
+2914505,Irará,BA,3
+2914604,Irecê,BA,3
+2914653,Itabela,BA,1
+2914703,Itaberaba,BA,3
+2914802,Itabuna,BA,3
+2914901,Itacaré,BA,3
+2915007,Itaeté,BA,2
+2915106,Itagi,BA,2
+2915205,Itagibá,BA,3
+2915304,Itagimirim,BA,1
+2915353,Itaguaçu da Bahia,BA,1
+2915403,Itaju do Colônia,BA,2
+2915502,Itajuípe,BA,2
+2915601,Itamaraju,BA,3
+2915700,Itamari,BA,1
+2915809,Itambé,BA,2
+2915908,Itanagra,BA,1
+2916005,Itanhém,BA,3
+2916104,Itaparica,BA,3
+2916203,Itapé,BA,2
+2916302,Itapebi,BA,2
+2916401,Itapetinga,BA,3
+2916500,Itapicuru,BA,1
+2916609,Itapitanga,BA,2
+2916708,Itaquara,BA,1
+2916807,Itarantim,BA,2
+2916856,Itatim,BA,1
+2916906,Itiruçu,BA,3
+2917003,Itiúba,BA,2
+2917102,Itororó,BA,2
+2917201,Ituaçu,BA,2
+2917300,Ituberá,BA,3
+2917334,Iuiu,BA,2
+2917359,Jaborandi,BA,2
+2917409,Jacaraci,BA,2
+2917508,Jacobina,BA,3
+2917607,Jaguaquara,BA,2
+2917706,Jaguarari,BA,3
+2917805,Jaguaripe,BA,1
+2917904,Jandaíra,BA,1
+2918001,Jequié,BA,3
+2918100,Jeremoabo,BA,2
+2918209,Jiquiriçá,BA,1
+2918308,Jitaúna,BA,1
+2918357,João Dourado,BA,2
+2918407,Juazeiro,BA,3
+2918456,Jucuruçu,BA,2
+2918506,Jussara,BA,2
+2918555,Jussari,BA,2
+2918605,Jussiape,BA,1
+2918704,Lafaiete Coutinho,BA,2
+2918753,Lagoa Real,BA,2
+2918803,Laje,BA,2
+2918902,Lajedão,BA,2
+2919009,Lajedinho,BA,2
+2919058,Lajedo do Tabocal,BA,2
+2919108,Lamarão,BA,2
+2919157,Lapão,BA,2
+2919207,Lauro de Freitas,BA,3
+2919306,Lençóis,BA,3
+2919405,Licínio de Almeida,BA,1
+2919504,Livramento de Nossa Senhora,BA,1
+2919553,Luís Eduardo Magalhães,BA,3
+2919603,Macajuba,BA,1
+2919702,Macarani,BA,2
+2919801,Macaúbas,BA,2
+2919900,Macururé,BA,2
+2919926,Madre de Deus,BA,3
+2919959,Maetinga,BA,2
+2920007,Maiquinique,BA,3
+2920106,Mairi,BA,2
+2920205,Malhada,BA,2
+2920304,Malhada de Pedras,BA,2
+2920403,Manoel Vitorino,BA,1
+2920452,Mansidão,BA,2
+2920502,Maracás,BA,3
+2920601,Maragogipe,BA,2
+2920700,Maraú,BA,3
+2920809,Marcionílio Souza,BA,2
+2920908,Mascote,BA,2
+2921005,Mata de São João,BA,3
+2921054,Matina,BA,2
+2921104,Medeiros Neto,BA,3
+2921203,Miguel Calmon,BA,2
+2921302,Milagres,BA,1
+2921401,Mirangaba,BA,2
+2921450,Mirante,BA,1
+2921500,Monte Santo,BA,1
+2921609,Morpará,BA,2
+2921708,Morro do Chapéu,BA,3
+2921807,Mortugaba,BA,1
+2921906,Mucugê,BA,3
+2922003,Mucuri,BA,3
+2922052,Mulungu do Morro,BA,2
+2922102,Mundo Novo,BA,2
+2922201,Muniz Ferreira,BA,2
+2922250,Muquém do São Francisco,BA,2
+2922300,Muritiba,BA,3
+2922409,Mutuípe,BA,2
+2922508,Nazaré,BA,3
+2922607,Nilo Peçanha,BA,2
+2922656,Nordestina,BA,2
+2922706,Nova Canaã,BA,2
+2922730,Nova Fátima,BA,3
+2922755,Nova Ibiá,BA,2
+2922805,Nova Itarana,BA,2
+2922854,Nova Redenção,BA,2
+2922904,Nova Soure,BA,2
+2923001,Nova Viçosa,BA,3
+2923035,Novo Horizonte,BA,2
+2923050,Novo Triunfo,BA,2
+2923100,Olindina,BA,2
+2923209,Oliveira dos Brejinhos,BA,2
+2923308,Ouriçangas,BA,2
+2923357,Ourolândia,BA,2
+2923407,Palmas de Monte Alto,BA,2
+2923506,Palmeiras,BA,3
+2923605,Paramirim,BA,3
+2923704,Paratinga,BA,2
+2923803,Paripiranga,BA,2
+2923902,Pau Brasil,BA,2
+2924009,Paulo Afonso,BA,3
+2924058,Pé de Serra,BA,2
+2924108,Pedrão,BA,1
+2924207,Pedro Alexandre,BA,2
+2924306,Piatã,BA,2
+2924405,Pilão Arcado,BA,1
+2924504,Pindaí,BA,2
+2924603,Pindobaçu,BA,1
+2924652,Pintadas,BA,2
+2924678,Piraí do Norte,BA,1
+2924702,Piripá,BA,1
+2924801,Piritiba,BA,1
+2924900,Planaltino,BA,2
+2925006,Planalto,BA,2
+2925105,Poções,BA,2
+2925204,Pojuca,BA,3
+2925253,Ponto Novo,BA,1
+2925303,Porto Seguro,BA,3
+2925402,Potiraguá,BA,3
+2925501,Prado,BA,3
+2925600,Presidente Dutra,BA,3
+2925709,Presidente Jânio Quadros,BA,2
+2925758,Presidente Tancredo Neves,BA,2
+2925808,Queimadas,BA,2
+2925907,Quijingue,BA,1
+2925931,Quixabeira,BA,2
+2925956,Rafael Jambeiro,BA,1
+2926004,Remanso,BA,2
+2926103,Retirolândia,BA,3
+2926202,Riachão das Neves,BA,1
+2926301,Riachão do Jacuípe,BA,3
+2926400,Riacho de Santana,BA,2
+2926509,Ribeira do Amparo,BA,1
+2926608,Ribeira do Pombal,BA,3
+2926657,Ribeirão do Largo,BA,1
+2926707,Rio de Contas,BA,3
+2926806,Rio do Antônio,BA,2
+2926905,Rio do Pires,BA,2
+2927002,Rio Real,BA,2
+2927101,Rodelas,BA,3
+2927200,Ruy Barbosa,BA,2
+2927309,Salinas da Margarida,BA,3
+2927408,Salvador,BA,3
+2927507,Santa Bárbara,BA,2
+2927606,Santa Brígida,BA,1
+2927705,Santa Cruz Cabrália,BA,3
+2927804,Santa Cruz da Vitória,BA,2
+2927903,Santa Inês,BA,2
+2928000,Santaluz,BA,3
+2928059,Santa Luzia,BA,1
+2928109,Santa Maria da Vitória,BA,3
+2928208,Santana,BA,2
+2928307,Santanópolis,BA,2
+2928406,Santa Rita de Cássia,BA,2
+2928505,Santa Terezinha,BA,2
+2928604,Santo Amaro,BA,3
+2928703,Santo Antônio de Jesus,BA,3
+2928802,Santo Estêvão,BA,3
+2928901,São Desidério,BA,3
+2928950,São Domingos,BA,3
+2929008,São Félix,BA,3
+2929057,São Félix do Coribe,BA,3
+2929107,São Felipe,BA,2
+2929206,São Francisco do Conde,BA,3
+2929255,São Gabriel,BA,2
+2929305,São Gonçalo dos Campos,BA,3
+2929354,São José da Vitória,BA,2
+2929370,São José do Jacuípe,BA,2
+2929404,São Miguel das Matas,BA,1
+2929503,São Sebastião do Passé,BA,3
+2929602,Sapeaçu,BA,3
+2929701,Sátiro Dias,BA,2
+2929750,Saubara,BA,2
+2929800,Saúde,BA,2
+2929909,Seabra,BA,3
+2930006,Sebastião Laranjeiras,BA,2
+2930105,Senhor do Bonfim,BA,3
+2930154,Serra do Ramalho,BA,2
+2930204,Sento Sé,BA,2
+2930303,Serra Dourada,BA,2
+2930402,Serra Preta,BA,2
+2930501,Serrinha,BA,3
+2930600,Serrolândia,BA,2
+2930709,Simões Filho,BA,3
+2930758,Sítio do Mato,BA,1
+2930766,Sítio do Quinto,BA,1
+2930774,Sobradinho,BA,3
+2930808,Souto Soares,BA,2
+2930907,Tabocas do Brejo Velho,BA,2
+2931004,Tanhaçu,BA,2
+2931053,Tanque Novo,BA,2
+2931103,Tanquinho,BA,3
+2931202,Taperoá,BA,2
+2931301,Tapiramutá,BA,2
+2931350,Teixeira de Freitas,BA,3
+2931400,Teodoro Sampaio,BA,1
+2931509,Teofilândia,BA,2
+2931608,Teolândia,BA,1
+2931707,Terra Nova,BA,3
+2931806,Tremedal,BA,2
+2931905,Tucano,BA,2
+2932002,Uauá,BA,2
+2932101,Ubaíra,BA,2
+2932200,Ubaitaba,BA,3
+2932309,Ubatã,BA,2
+2932408,Uibaí,BA,3
+2932457,Umburanas,BA,2
+2932507,Una,BA,2
+2932606,Urandi,BA,3
+2932705,Uruçuca,BA,3
+2932804,Utinga,BA,1
+2932903,Valença,BA,3
+2933000,Valente,BA,3
+2933059,Várzea da Roça,BA,2
+2933109,Várzea do Poço,BA,2
+2933158,Várzea Nova,BA,2
+2933174,Varzedo,BA,2
+2933208,Vera Cruz,BA,3
+2933257,Vereda,BA,2
+2933307,Vitória da Conquista,BA,3
+2933406,Wagner,BA,2
+2933455,Wanderley,BA,2
+2933505,Wenceslau Guimarães,BA,1
+2933604,Xique-Xique,BA,3
